@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "crystaloptimiser",
+	"version": "${version}",
+	"name": "Crystal Optimiser",
+	"description": "Client-side rendering tweaks and performance helpers.",
+	"authors": [
+		"You"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.crystaloptimiser.CrystalOptimiserClient"
+		],
+		"main": [
+			"com.crystaloptimiser.CrystalOptimiserMod"
+		]
+	},
+	"mixins": [
+		"crystaloptimiser.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
